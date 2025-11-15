@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Start Screen -->
+    <section id="screen-start" class="screen visible fade-in">
+        <div class="card center">
+            <h1 class="title">Interactive Quiz</h1>
+            <p class="subtitle">Sharpen your knowledge with quick, fun quizzes.</p>
+            <button id="btn-start" class="btn primary">Start Quiz</button>
+        </div>
+    </section>
+
+    <!-- Quiz Screen -->
+    <section id="screen-quiz" class="screen">
+        <div class="quiz-container">
+
+            <header class="quiz-header">
+                <div class="quiz-meta">
+                    <span id="question-count">1/10</span>
+                    <span id="timer" class="timer">60s</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+            </header>
+
+            <div id="question-card" class="question-card fade-slide">
+                <p id="question-text" class="question-text"></p>
+                <div id="options-box" class="options"></div>
+            </div>
+
+            <footer class="quiz-footer">
+                <button id="btn-next" class="btn next" disabled>Next</button>
+            </footer>
+        </div>
+    </section>
+
+    <!-- Results Screen -->
+    <section id="screen-results" class="screen fade-in">
+        <div class="card center">
+            <h1 class="title">Quiz Completed!</h1>
+
+            <div class="score-circle">
+                <span id="final-score" class="score">0</span>
+                <span class="total">/10</span>
+            </div>
+
+            <p id="score-message" class="score-message"></p>
+
+            <div class="result-details">
+                <p>Correct: <span id="correct-count"></span></p>
+                <p>Wrong: <span id="wrong-count"></span></p>
+                <p>Time Taken: <span id="time-taken"></span></p>
+            </div>
+
+            <div class="action-buttons">
+                <button id="btn-restart" class="btn primary">Restart</button>
+                <button id="btn-review" class="btn outline">Review Answers</button>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

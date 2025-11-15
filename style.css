@@ -1,0 +1,209 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #6a85f7, #9256e5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    color: #222;
+}
+
+.app {
+    width: 100%;
+    max-width: 720px;
+}
+
+/* Screens */
+.screen {
+    display: none;
+}
+
+.screen.visible {
+    display: block;
+}
+
+/* Card UI */
+.card {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+    padding: 40px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+}
+
+.center {
+    margin: auto;
+}
+
+/* Text */
+.title {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn {
+    padding: 14px 32px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.primary {
+    background: linear-gradient(135deg, #6a85f7, #9256e5);
+    color: white;
+}
+
+.primary:hover {
+    transform: translateY(-3px);
+}
+
+.outline {
+    background: white;
+    border: 2px solid #6e6eff;
+}
+
+.outline:hover {
+    background: #f5f5ff;
+}
+
+.next {
+    width: 100%;
+    background: #30c867;
+    color: white;
+}
+
+.next:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* Quiz Layout */
+.quiz-container {
+    background: rgba(255,255,255,0.97);
+    padding: 30px;
+    border-radius: 22px;
+}
+
+.quiz-meta {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+}
+
+.timer {
+    background: #ff5959;
+    padding: 6px 16px;
+    color: white;
+    border-radius: 15px;
+}
+
+/* Progress bar */
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #eaeaea;
+    margin-top: 14px;
+    border-radius: 6px;
+}
+
+#progress-fill {
+    height: 100%;
+    background: linear-gradient(135deg, #6a85f7, #9256e5);
+    width: 0;
+    transition: 0.4s ease;
+}
+
+/* Question card */
+.question-card {
+    margin-top: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.question-text {
+    font-size: 1.55rem;
+    margin-bottom: 20px;
+}
+
+/* Options */
+.options {
+    display: grid;
+    gap: 18px;
+}
+
+.option {
+    background: #f9f9ff;
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid #dcdcff;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.option:hover {
+    background: #efefff;
+    transform: translateY(-3px);
+}
+
+.option.selected { background: #6a85f7; color: white; }
+
+.option.correct { background: #30c867; color: white; }
+
+.option.wrong { background: #ff5959; color: white; }
+
+/* Results */
+.score-circle {
+    width: 150px;
+    height: 150px;
+    margin: 15px auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6a85f7, #9256e5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.8rem;
+    color: white;
+}
+
+.result-details {
+    margin: 20px 0;
+    background: #f5f5ff;
+    padding: 20px;
+    border-radius: 14px;
+}
+
+/* Animations */
+.fade-in { animation: fadeIn 0.6s ease; }
+.fade-slide { animation: slideUp 0.5s ease; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
